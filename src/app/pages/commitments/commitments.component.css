@@ -1,0 +1,752 @@
+/* Commitments Page - Premium Design */
+
+.commitments-page {
+  background-color: #ffffff;
+}
+
+/* Hero Section */
+.hero-section {
+  position: relative;
+  height: 450px;
+  background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+  background-image: url('/photos/8.jpg');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 80px;
+  overflow: hidden;
+}
+
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, rgba(26, 26, 26, 0.88) 0%, rgba(128, 0, 32, 0.35) 100%);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  color: #ffffff;
+  animation: fadeInUp 1s ease-out;
+}
+
+.hero-title {
+  font-size: 4rem;
+  font-weight: 900;
+  margin-bottom: 20px;
+  text-shadow: 3px 3px 15px rgba(0, 0, 0, 0.6);
+}
+
+.hero-subtitle {
+  font-size: 1.6rem;
+  color: #800020;
+  font-weight: 400;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.5);
+}
+
+/* Container */
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Intro Section */
+.intro-section {
+  margin-bottom: 80px;
+  text-align: center;
+  animation: fadeIn 1s ease-out;
+}
+
+.intro-content {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 50px;
+  background: linear-gradient(135deg, #f9f9f9 0%, #ffffff 100%);
+  border-radius: 25px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+}
+
+.intro-content h2 {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: #1a1a1a;
+  margin-bottom: 25px;
+  position: relative;
+  display: inline-block;
+}
+
+.intro-content h2::after {
+  content: '';
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 4px;
+  background: linear-gradient(90deg, #800020 0%, #660019 100%);
+  border-radius: 10px;
+}
+
+.intro-content p {
+  font-size: 1.15rem;
+  line-height: 2;
+  color: #555;
+  margin-top: 30px;
+}
+
+/* Section Titles */
+.section-title {
+  text-align: center;
+  font-size: 2.8rem;
+  font-weight: 800;
+  color: #1a1a1a;
+  margin-bottom: 20px;
+  position: relative;
+  display: inline-block;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.section-title::after {
+  content: '';
+  position: absolute;
+  bottom: -12px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100px;
+  height: 5px;
+  background: linear-gradient(90deg, #800020 0%, #660019 100%);
+  border-radius: 10px;
+}
+
+.section-subtitle {
+  text-align: center;
+  font-size: 1.2rem;
+  color: #666;
+  margin-bottom: 50px;
+}
+
+/* Commitments Section */
+.commitments-section {
+  margin-bottom: 100px;
+  animation: fadeIn 1.2s ease-out;
+  text-align: center;
+}
+
+.commitments-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+  margin-top: 60px;
+}
+
+.commitment-card {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  gap: 40px;
+  align-items: center;
+  background: #ffffff;
+  padding: 45px;
+  border-radius: 25px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+  transition: all 0.4s ease;
+  border: 2px solid transparent;
+  animation: slideInLeft 0.8s ease-out;
+}
+
+.commitment-card.reverse {
+  grid-template-columns: 1fr 200px;
+  animation: slideInRight 0.8s ease-out;
+}
+
+.commitment-card.reverse .commitment-icon-wrapper {
+  order: 2;
+}
+
+.commitment-card.reverse .commitment-content {
+  order: 1;
+}
+
+.commitment-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 60px rgba(128, 0, 32, 0.2);
+  border-color: #800020;
+}
+
+.commitment-icon-wrapper {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  transition: all 0.3s ease;
+}
+
+.commitment-card:hover .commitment-icon-wrapper {
+  transform: scale(1.1) rotate(5deg);
+  box-shadow: 0 15px 40px rgba(128, 0, 32, 0.4);
+}
+
+.commitment-icon {
+  font-size: 5rem;
+}
+
+.commitment-content h3 {
+  font-size: 2rem;
+  font-weight: 800;
+  color: #1a1a1a;
+  margin-bottom: 15px;
+}
+
+.commitment-desc {
+  font-size: 1.15rem;
+  color: #666;
+  line-height: 1.8;
+  margin-bottom: 25px;
+}
+
+.commitment-details {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.commitment-details li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 0;
+  font-size: 1.05rem;
+  color: #444;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.commitment-details li:last-child {
+  border-bottom: none;
+}
+
+.check-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  background: linear-gradient(135deg, #800020 0%, #660019 100%);
+  color: #ffffff;
+  border-radius: 50%;
+  font-weight: 700;
+  font-size: 0.9rem;
+  flex-shrink: 0;
+}
+
+/* Values Section */
+.values-section {
+  padding: 80px 0;
+  background: linear-gradient(135deg, #f5f5f5 0%, #ffffff 100%);
+  margin: 0 -20px 80px;
+  padding-left: 20px;
+  padding-right: 20px;
+  text-align: center;
+}
+
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 35px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.value-card {
+  background: #ffffff;
+  padding: 40px 30px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+}
+
+.value-card:hover {
+  transform: translateY(-10px);
+  border-color: #800020;
+  box-shadow: 0 15px 45px rgba(128, 0, 32, 0.2);
+}
+
+.value-icon {
+  font-size: 4rem;
+  margin-bottom: 20px;
+  animation: bounce 2s infinite;
+}
+
+.value-card h4 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin-bottom: 12px;
+}
+
+.value-card p {
+  font-size: 1rem;
+  color: #666;
+  line-height: 1.7;
+}
+
+/* Vision 2030 Section */
+.vision-section {
+  margin-bottom: 80px;
+}
+
+.vision-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+  background: linear-gradient(135deg, #f9f9f9 0%, #ffffff 100%);
+  padding: 60px;
+  border-radius: 25px;
+  box-shadow: 0 15px 50px rgba(0, 0, 0, 0.1);
+}
+
+.vision-image {
+  position: relative;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+}
+
+.vision-image img {
+  width: 100%;
+  height: 450px;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.vision-content:hover .vision-image img {
+  transform: scale(1.08);
+}
+
+.vision-text {
+  animation: fadeInRight 1s ease-out;
+}
+
+.vision-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 25px;
+  background: linear-gradient(135deg, #4CAF50 0%, #388E3C 100%);
+  color: #ffffff;
+  border-radius: 30px;
+  font-weight: 700;
+  font-size: 0.95rem;
+  margin-bottom: 25px;
+  box-shadow: 0 5px 20px rgba(76, 175, 80, 0.3);
+}
+
+.saudi-flag {
+  font-size: 1.5rem;
+}
+
+.vision-text h3 {
+  font-size: 2.2rem;
+  font-weight: 800;
+  color: #1a1a1a;
+  margin-bottom: 20px;
+  line-height: 1.4;
+}
+
+.vision-text p {
+  font-size: 1.1rem;
+  color: #555;
+  line-height: 2;
+  margin-bottom: 35px;
+}
+
+.vision-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.stat {
+  text-align: center;
+  padding: 25px;
+  background: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+}
+
+.stat:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(128, 0, 32, 0.2);
+}
+
+.stat-number {
+  font-size: 2.5rem;
+  font-weight: 900;
+  color: #800020;
+  margin-bottom: 8px;
+}
+
+.stat-label {
+  font-size: 0.95rem;
+  color: #666;
+  font-weight: 600;
+}
+
+/* Certifications Section */
+.certifications-section {
+  margin-bottom: 80px;
+  text-align: center;
+}
+
+.certifications-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+  margin-top: 50px;
+}
+
+.cert-card {
+  background: linear-gradient(135deg, #ffffff 0%, #f9f9f9 100%);
+  padding: 40px 30px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  border: 3px solid transparent;
+}
+
+.cert-card:hover {
+  transform: translateY(-10px);
+  border-color: #800020;
+  box-shadow: 0 15px 45px rgba(128, 0, 32, 0.25);
+}
+
+.cert-icon {
+  font-size: 4.5rem;
+  margin-bottom: 20px;
+  animation: pulse 2s infinite;
+}
+
+.cert-card h4 {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin-bottom: 12px;
+}
+
+.cert-card p {
+  font-size: 1rem;
+  color: #666;
+  line-height: 1.6;
+}
+
+/* Promise Section */
+.promise-section {
+  margin-bottom: 80px;
+  padding: 80px 60px;
+  background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+  border-radius: 30px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.promise-section::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  right: -50%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle, rgba(128, 0, 32, 0.15) 0%, transparent 70%);
+  animation: rotate 25s linear infinite;
+}
+
+.promise-content {
+  position: relative;
+  z-index: 2;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.promise-content h2 {
+  font-size: 2.8rem;
+  font-weight: 900;
+  color: #ffffff;
+  margin-bottom: 25px;
+}
+
+.promise-content > p {
+  font-size: 1.2rem;
+  color: #e0e0e0;
+  line-height: 2;
+  margin-bottom: 40px;
+}
+
+.promise-quote {
+  position: relative;
+  padding: 40px;
+  background: rgba(128, 0, 32, 0.1);
+  border-radius: 20px;
+  border: 2px solid #800020;
+}
+
+.quote-mark {
+  font-size: 4rem;
+  color: #800020;
+  font-weight: 900;
+  line-height: 1;
+  font-family: Georgia, serif;
+}
+
+.promise-quote p {
+  font-size: 1.5rem;
+  color: #800020;
+  font-weight: 700;
+  font-style: italic;
+  margin: 20px 0;
+  line-height: 1.6;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInRight {
+  from {
+    opacity: 0;
+    transform: translateX(50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-80px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(80px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+}
+
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .commitment-card,
+  .commitment-card.reverse {
+    grid-template-columns: 1fr;
+  }
+
+  .commitment-card.reverse .commitment-icon-wrapper,
+  .commitment-card.reverse .commitment-content {
+    order: initial;
+  }
+
+  .vision-content {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .vision-stats {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-section {
+    height: 350px;
+  }
+
+  .hero-title {
+    font-size: 2.5rem;
+  }
+
+  .hero-subtitle {
+    font-size: 1.2rem;
+  }
+
+  .section-title {
+    font-size: 2rem;
+  }
+
+  .intro-content {
+    padding: 35px;
+  }
+
+  .intro-content h2 {
+    font-size: 2rem;
+  }
+
+  .intro-content p {
+    font-size: 1rem;
+  }
+
+  .commitment-card {
+    padding: 30px;
+  }
+
+  .commitment-icon-wrapper {
+    width: 140px;
+    height: 140px;
+  }
+
+  .commitment-icon {
+    font-size: 3.5rem;
+  }
+
+  .commitment-content h3 {
+    font-size: 1.6rem;
+  }
+
+  .vision-content {
+    padding: 40px;
+  }
+
+  .vision-image img {
+    height: 300px;
+  }
+
+  .vision-text h3 {
+    font-size: 1.8rem;
+  }
+
+  .vision-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .promise-section {
+    padding: 50px 30px;
+  }
+
+  .promise-content h2 {
+    font-size: 2rem;
+  }
+
+  .promise-quote p {
+    font-size: 1.2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-section {
+    height: 280px;
+  }
+
+  .hero-title {
+    font-size: 2rem;
+  }
+
+  .hero-subtitle {
+    font-size: 1rem;
+  }
+
+  .section-title {
+    font-size: 1.6rem;
+  }
+
+  .intro-content {
+    padding: 25px;
+  }
+
+  .commitment-card {
+    padding: 25px;
+  }
+
+  .commitment-icon-wrapper {
+    width: 120px;
+    height: 120px;
+  }
+
+  .commitment-icon {
+    font-size: 3rem;
+  }
+
+  .vision-content {
+    padding: 30px;
+  }
+
+  .vision-badge {
+    font-size: 0.85rem;
+    padding: 8px 18px;
+  }
+
+  .promise-section {
+    padding: 40px 20px;
+  }
+
+  .quote-mark {
+    font-size: 3rem;
+  }
+}

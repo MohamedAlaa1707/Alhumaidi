@@ -1,0 +1,374 @@
+/* WhatsApp Button */
+.whatsapp-button {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  z-index: 1000;
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.whatsapp-button img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.whatsapp-button:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.35);
+}
+
+/* Host Container */
+:host {
+  display: block;
+  min-height: 100vh;
+  background-color: #ffffff;
+  padding-top: 85px;
+}
+
+@media (max-width: 992px) {
+  :host {
+    padding-top: 75px;
+  }
+}
+
+@media (max-width: 768px) {
+  :host {
+    padding-top: 70px;
+  }
+}
+
+@media (max-width: 576px) {
+  :host {
+    padding-top: 65px;
+  }
+}
+
+/* Main Navbar - Golden Meat Style */
+.main-navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1050;
+  padding: 5px 40px;
+  background-color: #ffffff !important;
+  border-bottom: 3px solid #800020;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+  transition: all 0.3s ease;
+}
+
+.main-navbar.shrink {
+  padding: 3px 40px;
+}
+
+.main-navbar .container-fluid {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+/* Logo Styles */
+.logo-brand {
+  text-decoration: none;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+}
+
+.logo-brand:hover {
+  transform: scale(1.08);
+}
+
+.main-logo {
+  height: 70px;
+  width: auto;
+  object-fit: contain;
+  transition: all 0.3s ease;
+}
+
+.main-navbar.shrink .main-logo {
+  height: 55px;
+  width: auto;
+}
+
+.main-navbar .navbar-nav {
+  display: flex;
+  flex-direction: row;
+  gap: 8px;
+}
+
+.main-navbar .nav-link {
+  color: #000000 !important;
+  font-size: 1.1rem;
+  padding: 10px 20px;
+  white-space: nowrap;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  border-radius: 4px;
+}
+
+.main-navbar .nav-link:hover {
+  color: #ffffff !important;
+  background-color: #800020;
+}
+
+.main-navbar .nav-link.active {
+  color: #ffffff !important;
+  background-color: #800020;
+}
+
+/* Mobile navbar styles */
+@media (max-width: 992px) {
+  .main-navbar {
+    padding: 5px 20px;
+  }
+
+  .main-navbar.shrink {
+    padding: 3px 20px;
+  }
+
+  .main-logo {
+    height: 60px;
+    width: auto;
+  }
+
+  .main-navbar.shrink .main-logo {
+    height: 50px;
+    width: auto;
+  }
+
+  .footer-logo-icon-large {
+    width: 80px;
+    height: 80px;
+  }
+}
+
+@media (max-width: 768px) {
+  .main-logo {
+    height: 55px;
+    width: auto;
+  }
+
+  .main-navbar.shrink .main-logo {
+    height: 45px;
+    width: auto;
+  }
+
+  .footer-logo-icon-large {
+    width: 70px;
+    height: 70px;
+  }
+}
+
+@media (max-width: 576px) {
+  .main-navbar .nav-link {
+    font-size: 0.85rem;
+    padding: 8px 10px;
+  }
+
+  .main-navbar .navbar-nav {
+    gap: 3px;
+  }
+
+  .main-logo {
+    height: 50px;
+    width: auto;
+  }
+
+  .main-navbar.shrink .main-logo {
+    height: 40px;
+    width: auto;
+  }
+
+  .footer-logo-icon-large {
+    width: 60px;
+    height: 60px;
+  }
+}
+
+@media (max-width: 400px) {
+  .main-navbar .nav-link {
+    font-size: 0.75rem;
+    padding: 6px 8px;
+  }
+
+  .main-logo {
+    height: 45px;
+    width: auto;
+  }
+
+  .main-navbar.shrink .main-logo {
+    height: 35px;
+    width: auto;
+  }
+}
+
+/* ========== Footer Styles - Golden Meat Style ========== */
+.main-footer {
+  background-color: #1a1a1a;
+  color: #ffffff;
+  padding-top: 50px;
+  margin-top: 50px;
+}
+
+.footer-section {
+  margin-bottom: 30px;
+}
+
+/* Footer Logo */
+.footer-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+.footer-logo-icon-large {
+  width: 100px;
+  height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: visible;
+}
+
+.footer-logo-image {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 4px 12px rgba(128, 0, 32, 0.3));
+}
+
+.footer-section h4 {
+  color: #800020;
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-bottom: 25px;
+  position: relative;
+  padding-bottom: 12px;
+}
+
+
+/* Footer Info List */
+.footer-info {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-info li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 15px;
+  color: #cccccc;
+  font-size: 0.95rem;
+}
+
+.footer-info li i {
+  color: #800020;
+  font-size: 1.1rem;
+  width: 20px;
+}
+
+/* Footer Links */
+.footer-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-links li {
+  margin-bottom: 12px;
+}
+
+.footer-links a {
+  color: #cccccc;
+  text-decoration: none;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+  display: inline-block;
+}
+
+.footer-links a:hover {
+  color: #800020;
+  padding-right: 8px;
+}
+
+/* Social Links */
+.social-links {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.social-links a {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  background-color: #2a2a2a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  font-size: 1.2rem;
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+.social-links a:hover {
+  background-color: #800020;
+  color: #ffffff;
+  transform: translateY(-4px);
+}
+
+/* Footer Bottom */
+.footer-bottom {
+  background-color: #111111;
+  padding: 20px 0;
+  margin-top: 40px;
+  text-align: center;
+}
+
+.footer-bottom p {
+  margin: 0;
+  color: #ffffff;
+  font-size: 0.9rem;
+}
+
+.footer-bottom strong {
+  color: #800020;
+}
+
+/* Footer Responsive */
+@media (max-width: 768px) {
+  .main-footer {
+    padding-top: 40px;
+    text-align: center;
+  }
+
+  .footer-logo {
+    justify-content: center;
+  }
+
+  .footer-section h4::after {
+    right: 50%;
+    transform: translateX(50%);
+  }
+
+  .footer-info li {
+    justify-content: center;
+  }
+
+  .social-links {
+    justify-content: center;
+  }
+}

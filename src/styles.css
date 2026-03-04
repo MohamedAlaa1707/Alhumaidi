@@ -1,0 +1,79 @@
+/* Import GE SS Two Light Font */
+@font-face {
+  font-family: 'GE SS Two Light';
+  src: url('https://www.arfonts.net/dw-ge-ss-two-light.woff2') format('woff2');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Burgundy Color Scheme */
+:root {
+  --primary-color: #800020;      /* Burgundy - Primary */
+  --primary-dark: #660019;       /* Dark Burgundy - Hover */
+  --primary-light: #a0002a;      /* Light Burgundy */
+  --bg-light: #ffffff;           /* Light Background */
+  --bg-dark: #1a1a1a;            /* Dark Background */
+  --text-dark: #1a1a1a;          /* Dark Text */
+  --text-light: #ffffff;         /* Light Text */
+  --text-gray: #666666;          /* Gray Text */
+  --border-color: #e0e0e0;       /* Border Color */
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'GE SS Two Light', 'Cairo', 'Segoe UI', Tahoma, sans-serif;
+  background-color: var(--bg-light);
+  color: var(--text-dark);
+  direction: rtl;
+}
+
+/* Global Button Styles */
+.btn-primary {
+  background-color: var(--primary-color) !important;
+  border-color: var(--primary-color) !important;
+  color: var(--text-dark) !important;
+  font-weight: 600;
+}
+
+.btn-primary:hover {
+  background-color: var(--primary-dark) !important;
+  border-color: var(--primary-dark) !important;
+}
+
+.btn-outline-primary {
+  border-color: var(--primary-color) !important;
+  color: var(--primary-color) !important;
+}
+
+.btn-outline-primary:hover {
+  background-color: var(--primary-color) !important;
+  color: var(--text-dark) !important;
+}
+
+/* Links */
+a {
+  color: var(--primary-color);
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--primary-dark);
+}
+
+/* Headings */
+h1, h2, h3, h4, h5, h6 {
+  color: var(--text-dark);
+}
+
+/* Section styling */
+.section-title {
+  color: var(--primary-color);
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+}

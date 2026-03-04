@@ -1,0 +1,137 @@
+<div class="commitments-page">
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <h1 class="hero-title">التزاماتنا</h1>
+      <p class="hero-subtitle">نلتزم بتقديم الأفضل لكم دائماً</p>
+    </div>
+  </section>
+
+  <div class="container">
+    <!-- Intro Section -->
+    <section class="intro-section">
+      <div class="intro-content">
+        <h2>التزامنا تجاهك</h2>
+        <p>
+          نحن في متجرنا نؤمن بأن الجودة والنزاهة هما أساس نجاحنا. لذلك نلتزم بمجموعة من القيم والمعايير
+          التي تضمن لك الحصول على أفضل المنتجات والخدمات. التزاماتنا ليست مجرد كلمات، بل هي ممارسات يومية
+          نطبقها في كل ما نقوم به.
+        </p>
+      </div>
+    </section>
+
+    <!-- Main Commitments -->
+    <section class="commitments-section">
+      <h2 class="section-title">التزاماتنا الأساسية</h2>
+      <div class="commitments-grid">
+        <div class="commitment-card" *ngFor="let commitment of commitments; let i = index"
+             [class.reverse]="i % 2 !== 0">
+          <div class="commitment-icon-wrapper" [style.background]="commitment.color">
+            <div class="commitment-icon">{{ commitment.icon }}</div>
+          </div>
+          <div class="commitment-content">
+            <h3>{{ commitment.title }}</h3>
+            <p class="commitment-desc">{{ commitment.description }}</p>
+            <ul class="commitment-details">
+              <li *ngFor="let detail of commitment.details">
+                <span class="check-icon">✓</span>
+                {{ detail }}
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Values -->
+    <section class="values-section">
+      <h2 class="section-title">قيمنا الجوهرية</h2>
+      <p class="section-subtitle">القيم التي نؤمن بها ونعمل من خلالها</p>
+      <div class="values-grid">
+        <div class="value-card" *ngFor="let value of values">
+          <div class="value-icon">{{ value.icon }}</div>
+          <h4>{{ value.title }}</h4>
+          <p>{{ value.description }}</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Vision 2030 Section -->
+    <section class="vision-section">
+      <div class="vision-content">
+        <div class="vision-image">
+          <img src="/photos/5.jpg" alt="رؤية 2030">
+        </div>
+        <div class="vision-text">
+          <div class="vision-badge">
+            <span class="saudi-flag">🇸🇦</span>
+            <span>رؤية السعودية 2030</span>
+          </div>
+          <h3>نفخر بمساهمتنا في رؤية المملكة</h3>
+          <p>
+            نحن ملتزمون بدعم رؤية المملكة العربية السعودية 2030 من خلال تعزيز المنتجات المحلية،
+            توفير فرص عمل للشباب السعودي، والمساهمة في تنمية الاقتصاد الوطني.
+          </p>
+          <div class="vision-stats">
+            <div class="stat">
+              <div class="stat-number">100%</div>
+              <div class="stat-label">منتجات محلية</div>
+            </div>
+            <div class="stat">
+              <div class="stat-number">80%</div>
+              <div class="stat-label">موظفون سعوديون</div>
+            </div>
+            <div class="stat">
+              <div class="stat-number">15+</div>
+              <div class="stat-label">سنوات خبرة</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section class="certifications-section">
+      <h2 class="section-title">الشهادات والاعتمادات</h2>
+      <div class="certifications-grid">
+        <div class="cert-card">
+          <div class="cert-icon">📜</div>
+          <h4>شهادة الجودة</h4>
+          <p>معتمد من هيئة الغذاء والدواء</p>
+        </div>
+        <div class="cert-card">
+          <div class="cert-icon">✅</div>
+          <h4>شهادة الحلال</h4>
+          <p>جميع منتجاتنا حلال ومعتمدة</p>
+        </div>
+        <div class="cert-card">
+          <div class="cert-icon">🏆</div>
+          <h4>شهادة التميز</h4>
+          <p>تميز في خدمة العملاء</p>
+        </div>
+        <div class="cert-card">
+          <div class="cert-icon">🌿</div>
+          <h4>شهادة الاستدامة</h4>
+          <p>ممارسات بيئية مستدامة</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="promise-section">
+      <div class="promise-content">
+        <h2>وعدنا لك</h2>
+        <p>
+          نعدك بأن نستمر في تقديم أعلى معايير الجودة والخدمة. التزاماتنا هي أساس ثقتك بنا،
+          ونحن نعمل يومياً للحفاظ على هذه الثقة وتعزيزها.
+        </p>
+        <div class="promise-quote">
+          <span class="quote-mark">"</span>
+          <p>جودة لا تقبل المساومة، وثقة نبنيها كل يوم</p>
+          <span class="quote-mark">"</span>
+        </div>
+      </div>
+    </section>
+  </div>
+</div>

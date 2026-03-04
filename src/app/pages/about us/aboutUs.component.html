@@ -1,0 +1,93 @@
+<div class="about-page">
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <h1 class="hero-title">من نحن</h1>
+      <p class="hero-subtitle">وجهتك الأولى للحوم الطازجة والفاخرة</p>
+    </div>
+  </section>
+
+  <div class="container">
+    <!-- Story Section -->
+    <section class="story-section">
+      <div class="story-content">
+        <h2 class="section-title">قصتنا</h2>
+        <div class="story-grid">
+          <div class="story-text">
+            <p class="story-paragraph">
+              بدأت رحلتنا من شغف حقيقي بتقديم أفضل أنواع اللحوم الطازجة لعملائنا. نؤمن بأن جودة اللحوم تصنع الفرق في كل وجبة، ولذلك نحرص على اختيار كل قطعة بعناية فائقة.
+            </p>
+            <p class="story-paragraph">
+              على مدار السنوات، بنينا علاقات قوية مع أفضل الموردين والمزارع المحلية لضمان حصولكم على لحوم طازجة يومياً. نحن لا نقدم فقط لحوم، بل نقدم تجربة متكاملة من الجودة والثقة والاحترافية.
+            </p>
+            <div class="story-stats">
+              <div class="stat-item">
+                <span class="stat-number">15+</span>
+                <span class="stat-label">سنة خبرة</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-number">5000+</span>
+                <span class="stat-label">عميل راضٍ</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-number">100%</span>
+                <span class="stat-label">طازج يومياً</span>
+              </div>
+            </div>
+          </div>
+          <div class="story-image">
+            <img src="photos/3.jpg" alt="قصتنا">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features-section">
+      <h2 class="section-title">لماذا نحن؟</h2>
+      <p class="section-subtitle">نلتزم بأعلى معايير الجودة والخدمة لنكون خيارك الأول دائماً</p>
+
+      <div class="features-grid">
+        <div class="feature-card" *ngFor="let feature of features">
+          <div class="feature-image">
+            <img [src]="feature.image" [alt]="feature.title">
+            <div class="feature-icon">{{ feature.icon }}</div>
+          </div>
+          <div class="feature-content">
+            <h3>{{ feature.title }}</h3>
+            <p>{{ feature.description }}</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Values Section -->
+    <section class="values-section">
+      <h2 class="section-title">قيمنا</h2>
+      <div class="values-grid">
+        <div class="value-card">
+          <div class="value-icon">🎯</div>
+          <h4>الجودة أولاً</h4>
+          <p>نضع الجودة في صدارة أولوياتنا دائماً</p>
+        </div>
+        <div class="value-card">
+          <div class="value-icon">🤝</div>
+          <h4>الأمانة والثقة</h4>
+          <p>نبني علاقاتنا على الصدق والشفافية</p>
+        </div>
+        <div class="value-card">
+          <div class="value-icon">💚</div>
+          <h4>الصحة والسلامة</h4>
+          <p>نلتزم بأعلى معايير الصحة والنظافة</p>
+        </div>
+        <div class="value-card">
+          <div class="value-icon">⭐</div>
+          <h4>رضا العملاء</h4>
+          <p>سعادتكم هي هدفنا الأساسي</p>
+        </div>
+      </div>
+    </section>
+
+  </div>
+</div>

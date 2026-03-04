@@ -1,0 +1,121 @@
+<!-- Hero Section - Before Slider -->
+<section class="hero-section">
+  <div class="container">
+    <h1>مرحباً بكم في الحميدي</h1>
+    <p>نقدم لكم أجود أنواع اللحوم الطازجة بأعلى معايير الجودة والنظافة</p>
+  </div>
+</section>
+
+<!-- Image Slider -->
+<div class="slider-container">
+  <!-- Slides -->
+  <div class="slider">
+    @for (image of images; track image; let i = $index) {
+      <img
+        [src]="image"
+        [alt]="'صورة ' + (i + 1)"
+        [class.active]="i === currentIndex"
+        class="slide"
+      />
+    }
+  </div>
+
+  <!-- Navigation Arrows -->
+  <button class="slider-btn prev-btn" (click)="prevSlide()">
+    <i class="bi bi-chevron-right"></i>
+  </button>
+  <button class="slider-btn next-btn" (click)="nextSlide()">
+    <i class="bi bi-chevron-left"></i>
+  </button>
+
+  <!-- Dots Indicator -->
+  <div class="slider-dots">
+    @for (image of images; track image; let i = $index) {
+      <span
+        class="dot"
+        [class.active]="i === currentIndex"
+        (click)="goToSlide(i)"
+      ></span>
+    }
+  </div>
+</div>
+
+<!-- Products Categories Section -->
+<section class="categories-section">
+  <div class="container">
+    <span class="section-label">منتجاتنا</span>
+    <h2 class="section-title">تشكيلة واسعة من أجود اللحوم</h2>
+
+    <!-- Categories Slider -->
+    <div class="categories-slider-container">
+      <button class="cat-slider-btn cat-prev-btn" (click)="prevCategory()">
+        <i class="bi bi-chevron-right"></i>
+      </button>
+
+      <div class="categories-slider">
+        <div class="categories-track" [class.animating]="isAnimating">
+          @for (category of categories; track $index; let i = $index) {
+            <div class="category-item" [style.animation-delay]="(i * 0.08) + 's'">
+              <div class="category-icon" [innerHTML]="category.icon"></div>
+              <h3>{{ category.name }}</h3>
+            </div>
+          }
+        </div>
+      </div>
+
+      <button class="cat-slider-btn cat-next-btn" (click)="nextCategory()">
+        <i class="bi bi-chevron-left"></i>
+      </button>
+    </div>
+
+    <!-- Dots -->
+    <div class="categories-dots">
+      @for (dot of categoryDots; track $index; let i = $index) {
+        <span
+          class="cat-dot"
+          [class.active]="i === currentCategoryPage"
+          (click)="goToCategoryPage(i)"
+        ></span>
+      }
+    </div>
+  </div>
+</section>
+
+<!-- Features Section -->
+<section class="features-section">
+  <div class="container">
+    <div class="features-grid">
+      <div class="feature-item">
+        <div class="feature-icon">
+          <i class="bi bi-award"></i>
+        </div>
+        <h3>جودة عالية</h3>
+        <p>نختار أفضل أنواع اللحوم بعناية فائقة</p>
+      </div>
+
+      <div class="feature-item">
+        <div class="feature-icon">
+          <i class="bi bi-truck"></i>
+        </div>
+        <h3>توصيل سريع</h3>
+        <p>نوصل طلبك لباب بيتك في أسرع وقت</p>
+      </div>
+
+      <div class="feature-item">
+        <div class="feature-icon">
+          <i class="bi bi-shield-check"></i>
+        </div>
+        <h3>ضمان الطازجة</h3>
+        <p>لحوم طازجة 100% مع ضمان الجودة</p>
+      </div>
+
+      <div class="feature-item">
+        <div class="feature-icon">
+          <i class="bi bi-cash-coin"></i>
+        </div>
+        <h3>أسعار منافسة</h3>
+        <p>أفضل الأسعار مع الحفاظ على الجودة</p>
+      </div>
+    </div>
+  </div>
+</section>

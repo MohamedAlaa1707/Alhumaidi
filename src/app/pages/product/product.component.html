@@ -1,0 +1,53 @@
+<div class="products-page">
+  <div class="container">
+    <!-- Header Section -->
+    <div class="page-header">
+      <h1>لحومنا الطازجة</h1>
+      <p class="subtitle">أجود أنواع اللحوم الطازجة يومياً من مصادر موثوقة</p>
+    </div>
+
+    <!-- Category Filter -->
+    <div class="category-filter">
+      <button
+        *ngFor="let category of categories"
+        class="category-btn"
+        [class.active]="selectedCategory === category.id"
+        (click)="selectCategory(category.id)">
+        {{ category.name }}
+      </button>
+    </div>
+
+    <!-- Products Grid -->
+    <div class="products-grid">
+      <div class="product-card" *ngFor="let product of filteredProducts">
+        <div class="product-image">
+          <img [src]="product.image" [alt]="product.name">
+          <div class="product-badge">طازج يومياً</div>
+        </div>
+        <div class="product-info">
+          <h3>{{ product.name }}</h3>
+          <p class="product-description">{{ product.description }}</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Info Section -->
+    <div class="info-section">
+      <div class="info-card">
+        <div class="info-icon">🥩</div>
+        <h4>جودة عالية</h4>
+        <p>نختار اللحوم بعناية فائقة</p>
+      </div>
+      <div class="info-card">
+        <div class="info-icon">✨</div>
+        <h4>طازج يومياً</h4>
+        <p>نوفر لحوم طازجة كل يوم</p>
+      </div>
+      <div class="info-card">
+        <div class="info-icon">🛡️</div>
+        <h4>فحص صحي</h4>
+        <p>جميع اللحوم مفحوصة ومعتمدة</p>
+      </div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,194 @@
+<div class="contact-page">
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <h1 class="hero-title">تواصل معنا</h1>
+      <p class="hero-subtitle white-text">نسعد بخدمتك والرد على استفساراتك</p>
+    </div>
+  </section>
+
+  <div class="container">
+    <!-- Quick Contact Info Cards -->
+    <section class="quick-contact-section">
+      <div class="contact-cards-grid">
+        <div class="contact-card" *ngFor="let info of contactInfo">
+          <div class="contact-icon">{{ info.icon }}</div>
+          <h3>{{ info.title }}</h3>
+          <div class="contact-details">
+            <p *ngFor="let detail of info.details"
+               [class.clickable]="info.link">
+              <a *ngIf="info.link" [href]="info.link" target="_blank">{{ detail }}</a>
+              <span *ngIf="!info.link">{{ detail }}</span>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Main Content: Form + Working Hours -->
+    <section class="main-content-section">
+      <div class="content-grid">
+        <!-- Contact Form -->
+        <div class="form-container">
+          <div class="section-header">
+            <h2>أرسل لنا رسالة</h2>
+            <p>نحن هنا للإجابة على أسئلتك ومساعدتك</p>
+          </div>
+
+          <form class="contact-form" (ngSubmit)="onSubmit()" #contactFormRef="ngForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">الاسم الكامل *</label>
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  [(ngModel)]="contactForm.name"
+                  class="form-control"
+                  placeholder="أدخل اسمك الكامل"
+                  required>
+              </div>
+
+              <div class="form-group">
+                <label for="phone">رقم الجوال *</label>
+                <input
+                  type="tel"
+                  id="phone"
+                  name="phone"
+                  [(ngModel)]="contactForm.phone"
+                  class="form-control"
+                  placeholder="+966 5X XXX XXXX"
+                  required>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="email">البريد الإلكتروني *</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                [(ngModel)]="contactForm.email"
+                class="form-control"
+                placeholder="example@email.com"
+                required>
+            </div>
+
+            <div class="form-group">
+              <label for="subject">الموضوع *</label>
+              <select
+                id="subject"
+                name="subject"
+                [(ngModel)]="contactForm.subject"
+                class="form-control"
+                required>
+                <option *ngFor="let subject of subjects" [value]="subject">
+                  {{ subject }}
+                </option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="message">الرسالة *</label>
+              <textarea
+                id="message"
+                name="message"
+                [(ngModel)]="contactForm.message"
+                class="form-control"
+                rows="5"
+                placeholder="اكتب رسالتك هنا..."
+                required></textarea>
+            </div>
+
+            <button
+              type="submit"
+              class="btn-submit"
+              [disabled]="!contactFormRef.form.valid">
+              <span>إرسال الرسالة</span>
+              <span class="btn-icon">📤</span>
+            </button>
+          </form>
+        </div>
+
+        <!-- Working Hours & Info -->
+        <div class="info-container">
+          <!-- Working Hours -->
+          <div class="working-hours-card">
+            <div class="card-header">
+              <div class="header-icon">🕐</div>
+              <h3>ساعات العمل</h3>
+            </div>
+            <div class="working-hours-list">
+              <div class="hour-item" *ngFor="let hour of workingHours" [class.closed]="!hour.isOpen">
+                <span class="day">{{ hour.day }}</span>
+                <span class="hours" [class.closed-text]="!hour.isOpen">
+                  {{ hour.isOpen ? hour.hours : 'مغلق' }}
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Additional Info -->
+          <div class="additional-info-card">
+            <div class="info-item">
+              <div class="info-icon">🏢</div>
+              <div class="info-content">
+                <h4>السجل التجاري</h4>
+                <p>1234567890</p>
+              </div>
+            </div>
+            <div class="info-item">
+              <div class="info-icon">📱</div>
+              <div class="info-content">
+                <h4>واتساب</h4>
+                <p>+966 55 123 4567</p>
+              </div>
+            </div>
+            <div class="info-item">
+              <div class="info-icon">🌐</div>
+              <div class="info-content">
+                <h4>تابعنا على</h4>
+                <div class="social-links">
+                  <a href="#" class="social-link" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                  <a href="#" class="social-link" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                  <a href="#" class="social-link" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+                  <a href="#" class="social-link" aria-label="Snapchat"><i class="bi bi-snapchat"></i></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="map-section">
+      <h2 class="section-title">موقعنا</h2>
+      <div class="map-info">
+        <div class="map-details">
+          <div class="map-icon-large">📍</div>
+          <h3>الرياض، المملكة العربية السعودية</h3>
+          <p>حي النموذجي، شارع الأمير محمد بن عبدالعزيز</p>
+          <a href="https://maps.google.com/?q=24.7136,46.6753"
+             target="_blank"
+             class="directions-link">
+            <span>🧭</span>
+            احصل على الاتجاهات
+          </a>
+        </div>
+      </div>
+      <div class="map-container">
+        <iframe
+          src="https://maps.google.com/maps?q=24.7136,46.6753&hl=ar&z=15&output=embed"
+          width="100%"
+          height="450"
+          style="border:0;"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+    </section>
+  </div>
+</div>
