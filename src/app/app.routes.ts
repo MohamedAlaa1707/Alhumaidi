@@ -6,10 +6,11 @@ import {AboutUsComponent} from "./pages/about us/aboutUs.component";
 import {CommitmentsComponent} from "./pages/commitments/commitments.component";
 
 export const routes: Routes = [
-  { path: '', component: HomeComponent },
+  { path: '', redirectTo: 'home', pathMatch: 'full' },
   { path: 'home', component: HomeComponent },
   { path: 'contactus', component: ContactUsComponent },
   { path: 'product', component: ProductComponent },
   { path: 'aboutus', component: AboutUsComponent },
   { path: 'commitments', component: CommitmentsComponent },
+  { path: '**', redirectTo: 'home' }
 ];

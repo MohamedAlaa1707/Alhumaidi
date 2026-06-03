@@ -45,7 +45,7 @@
 
 .hero-subtitle {
   font-size: 1.6rem;
-  color: #800020;
+  color: #ffffff;
   font-weight: 400;
   text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.5);
 }
@@ -374,7 +374,7 @@
 
 .vision-stats {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: 25px;
 }
 
@@ -620,7 +620,7 @@
   }
 
   .vision-stats {
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(2, 1fr);
   }
 }
 
