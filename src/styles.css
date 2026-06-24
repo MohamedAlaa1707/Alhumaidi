@@ -1,23 +1,30 @@
 /* Import GE SS Two Light Font */
 @font-face {
-  font-family: 'GE SS Two Light';
-  src: url('https://www.arfonts.net/dw-ge-ss-two-light.woff2') format('woff2');
+  font-family: "GE SS Two Light";
+  src: url("https://www.arfonts.net/dw-ge-ss-two-light.woff2") format("woff2");
   font-weight: 300;
   font-style: normal;
   font-display: swap;
 }
 
+/* Import Almarai Font */
+@font-face {
+  font-family: "Almarai";
+  src: url("https://fonts.googleapis.com/css2?family=Almarai:wght@400;700;800&display=swap");
+  font-display: swap;
+}
+
 /* Burgundy Color Scheme */
 :root {
-  --primary-color: #800020;      /* Burgundy - Primary */
-  --primary-dark: #660019;       /* Dark Burgundy - Hover */
-  --primary-light: #a0002a;      /* Light Burgundy */
-  --bg-light: #ffffff;           /* Light Background */
-  --bg-dark: #1a1a1a;            /* Dark Background */
-  --text-dark: #1a1a1a;          /* Dark Text */
-  --text-light: #ffffff;         /* Light Text */
-  --text-gray: #666666;          /* Gray Text */
-  --border-color: #e0e0e0;       /* Border Color */
+  --primary-color: #800020; /* Burgundy - Primary */
+  --primary-dark: #660019; /* Dark Burgundy - Hover */
+  --primary-light: #a0002a; /* Light Burgundy */
+  --bg-light: #ffffff; /* Light Background */
+  --bg-dark: #1a1a1a; /* Dark Background */
+  --text-dark: #1a1a1a; /* Dark Text */
+  --text-light: #ffffff; /* Light Text */
+  --text-gray: #666666; /* Gray Text */
+  --border-color: #e0e0e0; /* Border Color */
 }
 
 * {
@@ -27,7 +34,7 @@
 }
 
 body {
-  font-family: 'GE SS Two Light', 'Cairo', 'Segoe UI', Tahoma, sans-serif;
+  font-family: "GE SS Two Light", "Cairo", "Segoe UI", Tahoma, sans-serif;
   background-color: var(--bg-light);
   color: var(--text-dark);
   direction: rtl;
@@ -67,7 +74,12 @@ a:hover {
 }
 
 /* Headings */
-h1, h2, h3, h4, h5, h6 {
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
   color: var(--text-dark);
 }
 

@@ -1,28 +1,61 @@
-<nav class="navbar navbar-expand navbar-dark main-navbar" [class.shrink]="isScrolled">
+<nav class="navbar navbar-dark main-navbar" [class.shrink]="isScrolled">
   <div class="container-fluid">
-    <!-- Logo (Far Right) -->
-    <a class="navbar-brand logo-brand" routerLink="/home">
-      <img src="/photos/logo.png" alt="اللحم الذهبي" class="main-logo">
-    </a>
+    <!-- Logo and Navigation Wrapper -->
+    <div class="d-flex align-items-center">
+      <!-- Logo -->
+      <a class="navbar-brand logo-brand" routerLink="/home">
+        <img src="/photos/logo.png" alt="اللحم الذهبي" class="main-logo" />
+      </a>
 
-    <!-- Navigation Links (Center) -->
-    <ul class="navbar-nav mx-auto">
-      <li class="nav-item">
-        <a class="nav-link" routerLink="/home" routerLinkActive="active">الرئيسية</a>
-      </li>
-      <li class="nav-item">
-        <a class="nav-link" routerLink="/product" routerLinkActive="active">منتجاتنا</a>
-      </li>
-      <li class="nav-item">
-        <a class="nav-link" routerLink="/aboutus" routerLinkActive="active">من نحن</a>
-      </li>
-      <li class="nav-item">
-        <a class="nav-link" routerLink="/commitments" routerLinkActive="active">التزاماتنا</a>
-      </li>
-      <li class="nav-item">
-        <a class="nav-link" routerLink="/contactus" routerLinkActive="active">اتصل بنا</a>
-      </li>
-    </ul>
+      <!-- Navigation Links -->
+      <ul class="navbar-nav ms-4">
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/home" routerLinkActive="active"
+            >الرئيسية</a
+          >
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/aboutus" routerLinkActive="active"
+            >من نحن</a
+          >
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/product" routerLinkActive="active"
+            >منتجاتنا</a
+          >
+        </li>
+        <li class="nav-item">
+          <a
+            class="nav-link"
+            routerLink="/commitments"
+            routerLinkActive="active"
+            >التزاماتنا</a
+          >
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/contactus" routerLinkActive="active"
+            >اتصل بنا</a
+          >
+        </li>
+      </ul>
+    </div>
+
+    <!-- Social Icons (Left Side) -->
+    <div class="navbar-social-icons ms-auto">
+      <a href="#" target="_blank" aria-label="Facebook" class="social-icon">
+        <i class="bi bi-facebook"></i>
+      </a>
+      <a href="#" target="_blank" aria-label="Instagram" class="social-icon">
+        <i class="bi bi-instagram"></i>
+      </a>
+      <a
+        href="mailto:info@alhumaidi.com.sa"
+        aria-label="Email"
+        class="social-icon"
+      >
+        <i class="bi bi-envelope-fill"></i>
+      </a>
+    </div>
   </div>
 </nav>
 
@@ -36,32 +69,50 @@
       <div class="col-lg-4 col-md-6 footer-section">
         <div class="footer-logo">
           <div class="footer-logo-icon-large">
-            <img src="/photos/logo.png" alt="الحميدي" class="footer-logo-image">
+            <img
+              src="/photos/logo.png"
+              alt="الحميدي"
+              class="footer-logo-image"
+            />
           </div>
         </div>
         <ul class="footer-info">
           <li>
             <i class="bi bi-geo-alt-fill"></i>
-            <span>العنوان: ( الرياض - جدة - الدمام - الادارة العامة ) المملكة العربية السعودية</span>
+            <span
+              >العنوان: ( الرياض - جدة - الدمام - الادارة العامة ) المملكة
+              العربية السعودية</span
+            >
           </li>
           <li>
             <i class="bi bi-telephone-fill"></i>
-            <span>الهاتف: 0138177775</span>
+            <span class="footer-phone-text"
+              >الهاتف:
+              <span class="footer-phone-value">0138177775 Ext. 110</span></span
+            >
           </li>
           <li class="footer-info-emails">
             <i class="bi bi-envelope-fill"></i>
-            <span>البريد: customercare&#64;alhumaidi.com.sa<br>info&#64;alhumaidi.com.sa</span>
+            <div>
+              <div>البريد:</div>
+              <a href="mailto:customercare&#64;alhumaidi.com.sa"
+                >customercare&#64;alhumaidi.com.sa</a
+              >
+              <a href="mailto:info&#64;alhumaidi.com.sa"
+                >info&#64;alhumaidi.com.sa</a
+              >
+            </div>
           </li>
         </ul>
       </div>
 
       <!-- روابط سريعة -->
       <div class="col-lg-4 col-md-6 footer-section">
-        <h4>روابط سريعة</h4>
+        <h4 class="footer-title">روابط سريعة</h4>
         <ul class="footer-links">
           <li><a routerLink="/home">الرئيسية</a></li>
-          <li><a routerLink="/product">منتجاتنا</a></li>
           <li><a routerLink="/aboutus">من نحن</a></li>
+          <li><a routerLink="/product">منتجاتنا</a></li>
           <li><a routerLink="/commitments">التزاماتنا</a></li>
           <li><a routerLink="/contactus">اتصل بنا</a></li>
         </ul>
@@ -69,19 +120,13 @@
 
       <!-- تواصل معنا -->
       <div class="col-lg-4 col-md-12 footer-section">
-        <h4>تابعنا</h4>
+        <h4 class="footer-title">تابعنا</h4>
         <div class="social-links">
           <a href="#" target="_blank" aria-label="Facebook">
             <i class="bi bi-facebook"></i>
           </a>
           <a href="#" target="_blank" aria-label="Instagram">
             <i class="bi bi-instagram"></i>
-          </a>
-          <a href="#" target="_blank" aria-label="Twitter">
-            <i class="bi bi-twitter-x"></i>
-          </a>
-          <a href="#" target="_blank" aria-label="Snapchat">
-            <i class="bi bi-snapchat"></i>
           </a>
         </div>
       </div>
@@ -91,11 +136,17 @@
   <!-- Copyright -->
   <div class="footer-bottom">
     <div class="container">
-      <p>حقوق النشر © 2018 <strong>الحميدي</strong>. نلتزم بتقديم الأفضل لكم دائماً</p>
+      <p>
+        حقوق النشر © 2018 <strong class="brand-name">الحميدي</strong>. نلتزم
+        بتقديم الأفضل لكم دائماً
+      </p>
     </div>
   </div>
 </footer>
 
-<a href="https://wa.me/+966551234567" target="_blank" class="whatsapp-button">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp" />
+<a href="https://wa.me/966549300766" target="_blank" class="whatsapp-button">
+  <img
+    src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg"
+    alt="WhatsApp"
+  />
 </a>

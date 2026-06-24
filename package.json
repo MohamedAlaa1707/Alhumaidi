@@ -10,7 +10,11 @@
     "build:gh-pages": "ng build --configuration production --base-href /Butcher-shop/",
     "build:dev": "ng build --configuration development",
     "watch": "ng build --watch --configuration development",
-    "test": "ng test"
+    "test": "ng test",
+    "pw:install": "playwright install chromium",
+    "pw:health": "playwright test tests/health-check.spec.ts --project=chromium --reporter=line",
+    "dev:open": "node scripts/dev-open.cjs",
+    "dev:stop": "node scripts/dev-stop.cjs"
   },
   "private": true,
   "dependencies": {
@@ -31,6 +35,7 @@
     "@angular-devkit/build-angular": "^18.2.2",
     "@angular/cli": "^18.2.2",
     "@angular/compiler-cli": "^18.2.0",
+    "@playwright/test": "^1.60.0",
     "@types/jasmine": "~5.1.0",
     "jasmine-core": "~5.2.0",
     "karma": "~6.4.0",

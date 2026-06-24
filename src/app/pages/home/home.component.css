@@ -2,9 +2,9 @@
 .slider-container {
   position: relative;
   width: 100%;
-  height: 70vh;
+  height: 85vh;
   overflow: hidden;
-  background-color: #1a1a1a;
+  background-color: #ffffff;
 }
 
 /* Slides */
@@ -20,7 +20,8 @@
   left: 0;
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
+  object-position: center;
   opacity: 0;
   transition: opacity 0.8s ease-in-out;
 }
@@ -96,7 +97,7 @@
 /* Responsive Slider */
 @media (max-width: 768px) {
   .slider-container {
-    height: 50vh;
+    height: 60vh;
   }
 
   .slider-btn {
@@ -133,6 +134,12 @@
   margin-bottom: 20px;
 }
 
+.hero-section h1.welcome-title {
+  font-family: "Almarai", "GE SS Two Light", "Cairo", sans-serif;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
 .hero-section p {
   color: #ffffff;
   font-size: 1.3rem;
@@ -161,6 +168,133 @@
   box-shadow: 0 10px 30px rgba(128, 0, 32, 0.4);
 }
 
+/* ========== Partners Section ========== */
+.partners-section {
+  padding: 80px 20px;
+  background-color: #f9f9f9;
+  text-align: center;
+}
+
+.section-label.partners-label {
+  font-family: "Almarai", "GE SS Two Light", "Cairo", sans-serif;
+  font-size: 2.2rem;
+  font-weight: 800;
+  text-transform: none;
+  letter-spacing: 0;
+  display: block;
+  margin-bottom: 20px;
+  color: #800020;
+}
+
+.partners-slider-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.partners-slider {
+  overflow: hidden;
+  width: 1050px;
+}
+
+.partners-track {
+  display: flex;
+}
+
+.partners-track .partner-item {
+  flex: 0 0 210px;
+  padding: 20px 10px;
+  opacity: 1;
+  transform: translateX(0) scale(1);
+  transition:
+    opacity 0.4s ease,
+    transform 0.4s ease;
+}
+
+.partners-track.animating .partner-item {
+  animation: slideIn 0.5s ease-out forwards;
+}
+
+.partner-item {
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.partner-item:hover {
+  transform: translateY(-10px);
+}
+
+.partner-image {
+  width: 170px;
+  height: 170px;
+  object-fit: contain;
+  object-position: center;
+  padding: 10px;
+  box-sizing: border-box;
+  border-radius: 50%;
+  background-color: #fff;
+  border: 3px solid #800020;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(128, 0, 32, 0.15);
+}
+
+.partner-item:hover .partner-image {
+  transform: scale(1.1);
+  box-shadow: 0 8px 25px rgba(128, 0, 32, 0.3);
+  border-color: #660019;
+}
+
+.partner-slider-btn {
+  width: 45px;
+  height: 45px;
+  border: none;
+  background-color: #800020;
+  color: #ffffff;
+  font-size: 1.3rem;
+  cursor: pointer;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  flex-shrink: 0;
+}
+
+.partner-slider-btn:hover {
+  background-color: #660019;
+  transform: scale(1.1);
+}
+
+.partners-dots {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 30px;
+}
+
+.partner-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background-color: #ddd;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.partner-dot:hover {
+  background-color: #bbb;
+}
+
+.partner-dot.active {
+  background-color: #800020;
+  transform: scale(1.2);
+}
+
 /* ========== Categories Section ========== */
 .categories-section {
   padding: 80px 20px;
@@ -174,6 +308,16 @@
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 2px;
+}
+
+.section-label.products-label {
+  font-family: "Almarai", "GE SS Two Light", "Cairo", sans-serif;
+  font-size: 2.2rem;
+  font-weight: 800;
+  text-transform: none;
+  letter-spacing: 0;
+  display: block;
+  margin-bottom: 20px;
 }
 
 .categories-section .section-title {
@@ -260,7 +404,9 @@
   padding: 20px 10px;
   opacity: 1;
   transform: translateX(0) scale(1);
-  transition: opacity 0.4s ease, transform 0.4s ease;
+  transition:
+    opacity 0.4s ease,
+    transform 0.4s ease;
 }
 
 .categories-track.animating .category-item {
@@ -378,6 +524,12 @@
   margin-bottom: 10px;
 }
 
+.feature-item h3.feature-title {
+  font-family: "Almarai", "GE SS Two Light", "Cairo", sans-serif;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+}
+
 .feature-item p {
   color: #cccccc;
   font-size: 0.95rem;
@@ -389,6 +541,12 @@
 @media (max-width: 992px) {
   .features-grid {
     grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 992px) {
+  .partners-slider {
+    width: 840px;
   }
 }
 
@@ -417,6 +575,19 @@
   .category-item h3 {
     font-size: 1rem;
   }
+
+  .partners-slider {
+    width: 360px;
+  }
+
+  .partners-track .partner-item {
+    flex: 0 0 120px;
+  }
+
+  .partner-image {
+    width: 100px;
+    height: 100px;
+  }
 }
 
 @media (max-width: 576px) {
@@ -438,6 +609,25 @@
   }
 
   .cat-slider-btn {
+    width: 35px;
+    height: 35px;
+    font-size: 1rem;
+  }
+
+  .partners-slider {
+    width: 270px;
+  }
+
+  .partners-track .partner-item {
+    flex: 0 0 90px;
+  }
+
+  .partner-image {
+    width: 80px;
+    height: 80px;
+  }
+
+  .partner-slider-btn {
     width: 35px;
     height: 35px;
     font-size: 1rem;

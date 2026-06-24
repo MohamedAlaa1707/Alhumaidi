@@ -3,7 +3,7 @@
   <section class="hero-section">
     <div class="hero-overlay"></div>
     <div class="hero-content">
-      <h1 class="hero-title">تواصل معنا</h1>
+      <h1 class="hero-title contact-hero-title">تواصل معنا</h1>
       <p class="hero-subtitle white-text">نسعد بخدمتك والرد على استفساراتك</p>
     </div>
   </section>
@@ -14,13 +14,18 @@
       <div class="contact-cards-grid">
         <div class="contact-card" *ngFor="let info of contactInfo">
           <div class="contact-icon">{{ info.icon }}</div>
-          <h3>{{ info.title }}</h3>
+          <h3 class="contact-info-heading">{{ info.title }}</h3>
           <div class="contact-details">
-            <p *ngFor="let detail of info.details; let i = index"
-               [class.clickable]="getDetailLink(info, i)">
-              <a *ngIf="getDetailLink(info, i) as detailLink"
-                 [href]="detailLink"
-                 [attr.target]="detailLink.startsWith('http') ? '_blank' : null">{{ detail }}</a>
+            <p
+              *ngFor="let detail of info.details; let i = index"
+              [class.clickable]="getDetailLink(info, i)"
+            >
+              <a
+                *ngIf="getDetailLink(info, i) as detailLink"
+                [href]="detailLink"
+                [attr.target]="detailLink.startsWith('http') ? '_blank' : null"
+                >{{ detail }}</a
+              >
               <span *ngIf="!getDetailLink(info, i)">{{ detail }}</span>
             </p>
           </div>
@@ -34,11 +39,15 @@
         <!-- Contact Form -->
         <div class="form-container">
           <div class="section-header">
-            <h2>أرسل لنا رسالة</h2>
+            <h2 class="form-title">أرسل لنا رسالة</h2>
             <p>نحن هنا للإجابة على أسئلتك ومساعدتك</p>
           </div>
 
-          <form class="contact-form" (ngSubmit)="onSubmit()" #contactFormRef="ngForm">
+          <form
+            class="contact-form"
+            (ngSubmit)="onSubmit()"
+            #contactFormRef="ngForm"
+          >
             <div class="form-row">
               <div class="form-group">
                 <label for="name">الاسم الكامل *</label>
@@ -49,11 +58,12 @@
                   [(ngModel)]="contactForm.name"
                   class="form-control"
                   placeholder="أدخل اسمك الكامل"
-                  required>
+                  required
+                />
               </div>
 
               <div class="form-group">
-                <label for="phone">رقم الجوال *</label>
+                <label for="phone">رقم الجوال</label>
                 <input
                   type="tel"
                   id="phone"
@@ -67,12 +77,13 @@
                   inputmode="tel"
                   autocomplete="tel"
                   maxlength="16"
-                  required>
-                <p class="field-error" *ngIf="phoneRef.hasError('required') && phoneRef.touched">
-                  رقم الجوال مطلوب
-                </p>
-                <p class="field-error" *ngIf="phoneRef.hasError('saudiPhone') && phoneRef.touched">
-                  يرجى إدخال رقم جوال سعودي صحيح (مثال: 0549300766 أو +966549300766)
+                />
+                <p
+                  class="field-error"
+                  *ngIf="phoneRef.hasError('saudiPhone') && phoneRef.touched"
+                >
+                  يرجى إدخال رقم جوال سعودي صحيح (مثال: 0549300766 أو
+                  +966549300766)
                 </p>
               </div>
             </div>
@@ -86,7 +97,8 @@
                 [(ngModel)]="contactForm.email"
                 class="form-control"
                 placeholder="example@email.com"
-                required>
+                required
+              />
             </div>
 
             <div class="form-group">
@@ -96,7 +108,8 @@
                 name="subject"
                 [(ngModel)]="contactForm.subject"
                 class="form-control"
-                required>
+                required
+              >
                 <option *ngFor="let subject of subjects" [value]="subject">
                   {{ subject }}
                 </option>
@@ -112,11 +125,17 @@
                 class="form-control"
                 rows="5"
                 placeholder="اكتب رسالتك هنا..."
-                required></textarea>
+                required
+              ></textarea>
             </div>
 
-            <div class="form-feedback success" *ngIf="submitSuccess" role="status">
-              شكراً لتواصلك معنا! تم إرسال رسالتك بنجاح وسنرد عليك في أقرب وقت ممكن.
+            <div
+              class="form-feedback success"
+              *ngIf="submitSuccess"
+              role="status"
+            >
+              شكراً لتواصلك معنا! تم إرسال رسالتك بنجاح وسنرد عليك في أقرب وقت
+              ممكن.
             </div>
             <div class="form-feedback error" *ngIf="submitError" role="alert">
               {{ submitError }}
@@ -124,9 +143,12 @@
 
             <button
               type="submit"
-              class="btn-submit"
-              [disabled]="!contactFormRef.form.valid || isSubmitting">
-              <span>{{ isSubmitting ? 'جاري الإرسال...' : 'إرسال الرسالة' }}</span>
+              class="btn-submit submit-btn-text"
+              [disabled]="!contactFormRef.form.valid || isSubmitting"
+            >
+              <span>{{
+                isSubmitting ? "جاري الإرسال..." : "إرسال الرسالة"
+              }}</span>
               <span class="btn-icon" *ngIf="!isSubmitting">📤</span>
             </button>
           </form>
@@ -138,13 +160,17 @@
           <div class="working-hours-card">
             <div class="card-header">
               <div class="header-icon">🕐</div>
-              <h3>ساعات العمل</h3>
+              <h3 class="working-hours-title">ساعات العمل</h3>
             </div>
             <div class="working-hours-list">
-              <div class="hour-item" *ngFor="let hour of workingHours" [class.closed]="!hour.isOpen">
+              <div
+                class="hour-item"
+                *ngFor="let hour of workingHours"
+                [class.closed]="!hour.isOpen"
+              >
                 <span class="day">{{ hour.day }}</span>
                 <span class="hours" [class.closed-text]="!hour.isOpen">
-                  {{ hour.isOpen ? hour.hours : 'مغلق' }}
+                  {{ hour.isOpen ? hour.hours : "مغلق" }}
                 </span>
               </div>
             </div>
@@ -153,20 +179,23 @@
           <!-- Additional Info -->
           <div class="additional-info-card">
             <div class="info-item">
-              <div class="info-icon">📱</div>
+              <div class="info-icon">💱</div>
               <div class="info-content">
-                <h4>واتساب</h4>
+                <h4 class="whatsapp-title">واتساب</h4>
                 <p>0549300766</p>
               </div>
             </div>
             <div class="info-item">
               <div class="info-icon">🌐</div>
               <div class="info-content">
-                <h4>تابعنا على</h4>
+                <h4 class="contact-info-title">تابعنا على</h4>
                 <div class="social-links">
-                  <a href="#" class="social-link" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
-                  <a href="#" class="social-link" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
-                  <a href="#" class="social-link" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+                  <a href="#" class="social-link" aria-label="Facebook"
+                    ><i class="bi bi-facebook"></i
+                  ></a>
+                  <a href="#" class="social-link" aria-label="Instagram"
+                    ><i class="bi bi-instagram"></i
+                  ></a>
                 </div>
               </div>
             </div>
@@ -177,18 +206,20 @@
 
     <!-- Locations Map Section -->
     <section class="map-section">
-      <h2 class="section-title">مواقعنا</h2>
+      <h2 class="section-title locations-title">مواقعنا</h2>
       <div class="locations-grid-wrapper">
         <div class="locations-grid">
           <div class="location-card" *ngFor="let location of officeLocations">
             <div class="map-details location-details">
-              <div class="map-icon-large location-icon">📍</div>
-              <h3>{{ location.title }}</h3>
+              <div class="map-icon-large location-icon">📑</div>
+              <h3 class="location-title">{{ location.title }}</h3>
               <p>{{ location.lat }}, {{ location.lng }}</p>
-              <a [href]="location.directionsUrl"
-                 target="_blank"
-                 rel="noopener noreferrer"
-                 class="directions-link">
+              <a
+                [href]="location.directionsUrl"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="directions-link"
+              >
                 <span>🧭</span>
                 احصل على الاتجاهات
               </a>
@@ -198,11 +229,12 @@
                 [src]="location.safeEmbedUrl"
                 width="100%"
                 height="180"
-                style="border:0;"
+                style="border: 0"
                 allowfullscreen=""
                 loading="lazy"
                 referrerpolicy="no-referrer-when-downgrade"
-                [title]="location.title">
+                [title]="location.title"
+              >
               </iframe>
             </div>
           </div>

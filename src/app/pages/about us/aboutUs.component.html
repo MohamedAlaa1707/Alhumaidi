@@ -3,8 +3,10 @@
   <section class="hero-section">
     <div class="hero-overlay"></div>
     <div class="hero-content">
-      <h1 class="hero-title">من نحن</h1>
-      <p class="hero-subtitle">وجهتك الأولى للحوم الطازجة والفاخرة</p>
+      <h1 class="hero-title about-hero-title">من نحن</h1>
+      <p class="hero-subtitle about-hero-subtitle">
+        وجهتك الأولى للحوم الطازجة والفاخرة
+      </p>
     </div>
   </section>
 
@@ -16,7 +18,18 @@
         <div class="story-grid">
           <div class="story-text">
             <p class="story-paragraph">
-              نحن شركة الحميدي العالمية للأغذية المحدودة تأسست شركتنا بمدينة الدمام عام 2018 م ، هي إحدى الشركات الرائدة في استيراد وتجارة اللحوم الطازجة والمجمدة. ومصادر لحومنا من الدول التالية ( نيوزلندا ، أستراليا ، البرازيل ، الهند ) ، نتميز بتوفير تشكيلة واسعة من اللحوم المختارة بعناية لتلبية متطلبات السوق بأسعار تنافسية وجودة لا تُضاهى. نلتزم بالمعايير الصحية الصارمة لنكون الشريك الموثوق لعملائنا من الأسر، والمطاعم، وقطاع الضيافة و التموين .
+              تأسست شركة الحميدي العالمية في الدمام عام 2018 لتكون اسما مرادفا
+              للثقة والجودة في عالم استيراد وتوزيع اللحوم الطازجة والمبردة
+              والمجمدة من افضل المصادر العالمية والمحلية, وتحرص الشركة على توفير
+              أعلى معايير الجودة والسلامة الغذائية والالتزام بالضوابط الشرعية
+              لتلبية احتياجات شركات الاغذية والمطاعم وقطاع التموين وحتى الافراد,
+              لأننا نضع سلامة المنتجات الغذائية ذات الجودة العالية على رأس
+              اولوياتنا, ونعتمد في ذلك على احدث انظمة التبريد والتجميد ومطابقة
+              اعلى المعايير العالمية والمحلية لضمان الحفاظ عليها طازجة و صحية
+              لأننا حريصون على اختيار منتجاتنا بعناية فائقة من مزارع ومصادر
+              موثوقة سواء كانت محلية او عالمية مثل " البرازيل واستراليا والهند
+              ونيوزيلاندا وباكستان" بهدف تلبية متطلبات السوق بجودة لا تُضاهى,
+              لنكون الشريك الموثوق لعملائنا.
             </p>
             <div class="story-stats">
               <div class="stat-item">
@@ -30,7 +43,12 @@
             </div>
           </div>
           <div class="story-image">
-            <img src="photos/3.jpg" alt="قصتنا">
+            <img
+              src="/photos/optimized/3.webp"
+              alt="قصتنا"
+              loading="lazy"
+              decoding="async"
+            />
           </div>
         </div>
       </div>
@@ -39,12 +57,19 @@
     <!-- Features Section -->
     <section class="features-section">
       <h2 class="section-title">لماذا نحن؟</h2>
-      <p class="section-subtitle">نلتزم بأعلى معايير الجودة والخدمة لنكون خيارك الأول دائماً</p>
+      <p class="section-subtitle about-commitment">
+        نلتزم بأعلى معايير الجودة والخدمة لنكون خيارك الأول دائماً
+      </p>
 
       <div class="features-grid">
         <div class="feature-card" *ngFor="let feature of features">
           <div class="feature-image">
-            <img [src]="feature.image" [alt]="feature.title">
+            <img
+              [src]="feature.image"
+              [alt]="feature.title"
+              loading="lazy"
+              decoding="async"
+            />
             <div class="feature-icon">{{ feature.icon }}</div>
           </div>
           <div class="feature-content">
@@ -81,6 +106,5 @@
         </div>
       </div>
     </section>
-
   </div>
 </div>

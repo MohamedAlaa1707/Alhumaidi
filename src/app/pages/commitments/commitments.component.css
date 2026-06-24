@@ -9,7 +9,7 @@
   position: relative;
   height: 450px;
   background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
-  background-image: url('/photos/8.jpg');
+  background-image: url("/photos/8.jpg");
   background-size: cover;
   background-position: center;
   display: flex;
@@ -25,7 +25,11 @@
   left: 0;
   width: 100%;
   height: 100%;
-  background: linear-gradient(135deg, rgba(26, 26, 26, 0.88) 0%, rgba(128, 0, 32, 0.35) 100%);
+  background: linear-gradient(
+    135deg,
+    rgba(26, 26, 26, 0.88) 0%,
+    rgba(128, 0, 32, 0.35) 100%
+  );
 }
 
 .hero-content {
@@ -41,6 +45,12 @@
   font-weight: 900;
   margin-bottom: 20px;
   text-shadow: 3px 3px 15px rgba(0, 0, 0, 0.6);
+}
+
+.hero-title.commitments-hero-title {
+  font-family: "Almarai", "GE SS Two Light", "Cairo", sans-serif;
+  font-weight: 800;
+  letter-spacing: 1px;
 }
 
 .hero-subtitle {
@@ -82,8 +92,14 @@
   display: inline-block;
 }
 
+.intro-content h2.intro-title {
+  font-family: "Almarai", "GE SS Two Light", "Cairo", sans-serif;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+}
+
 .intro-content h2::after {
-  content: '';
+  content: "";
   position: absolute;
   bottom: -10px;
   left: 50%;
@@ -114,8 +130,16 @@
   transform: translateX(-50%);
 }
 
+.section-title.commitments-main-title,
+.section-title.core-values-title,
+.section-title.certifications-title {
+  font-family: "Almarai", "GE SS Two Light", "Cairo", sans-serif;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+}
+
 .section-title::after {
-  content: '';
+  content: "";
   position: absolute;
   bottom: -12px;
   left: 50%;
@@ -131,6 +155,12 @@
   font-size: 1.2rem;
   color: #666;
   margin-bottom: 50px;
+}
+
+.section-subtitle.values-subtitle {
+  font-family: "Almarai", "GE SS Two Light", "Cairo", sans-serif;
+  font-weight: 700;
+  letter-spacing: 0.5px;
 }
 
 /* Commitments Section */
@@ -205,6 +235,12 @@
   font-weight: 800;
   color: #1a1a1a;
   margin-bottom: 15px;
+}
+
+.commitment-content h3.commitment-title {
+  font-family: "Almarai", "GE SS Two Light", "Cairo", sans-serif;
+  font-weight: 800;
+  letter-spacing: 0.5px;
 }
 
 .commitment-desc {
@@ -295,6 +331,12 @@
   margin-bottom: 12px;
 }
 
+.value-card h4.value-title {
+  font-family: "Almarai", "GE SS Two Light", "Cairo", sans-serif;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+}
+
 .value-card p {
   font-size: 1rem;
   color: #666;
@@ -344,13 +386,19 @@
   align-items: center;
   gap: 10px;
   padding: 10px 25px;
-  background: linear-gradient(135deg, #4CAF50 0%, #388E3C 100%);
+  background: linear-gradient(135deg, #4caf50 0%, #388e3c 100%);
   color: #ffffff;
   border-radius: 30px;
   font-weight: 700;
   font-size: 0.95rem;
   margin-bottom: 25px;
   box-shadow: 0 5px 20px rgba(76, 175, 80, 0.3);
+}
+
+.vision-badge.vision-badge-text {
+  font-family: "Almarai", "GE SS Two Light", "Cairo", sans-serif;
+  font-weight: 800;
+  letter-spacing: 0.5px;
 }
 
 .saudi-flag {
@@ -363,6 +411,12 @@
   color: #1a1a1a;
   margin-bottom: 20px;
   line-height: 1.4;
+}
+
+.vision-text h3.vision-title {
+  font-family: "Almarai", "GE SS Two Light", "Cairo", sans-serif;
+  font-weight: 800;
+  letter-spacing: 0.5px;
 }
 
 .vision-text p {
@@ -447,6 +501,12 @@
   margin-bottom: 12px;
 }
 
+.cert-card h4.cert-title {
+  font-family: "Almarai", "GE SS Two Light", "Cairo", sans-serif;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+}
+
 .cert-card p {
   font-size: 1rem;
   color: #666;
@@ -465,13 +525,17 @@
 }
 
 .promise-section::before {
-  content: '';
+  content: "";
   position: absolute;
   top: -50%;
   right: -50%;
   width: 200%;
   height: 200%;
-  background: radial-gradient(circle, rgba(128, 0, 32, 0.15) 0%, transparent 70%);
+  background: radial-gradient(
+    circle,
+    rgba(128, 0, 32, 0.15) 0%,
+    transparent 70%
+  );
   animation: rotate 25s linear infinite;
 }
 
@@ -487,6 +551,12 @@
   font-weight: 900;
   color: #ffffff;
   margin-bottom: 25px;
+}
+
+.promise-content h2.promise-title {
+  font-family: "Almarai", "GE SS Two Light", "Cairo", sans-serif;
+  font-weight: 800;
+  letter-spacing: 0.5px;
 }
 
 .promise-content > p {
@@ -519,6 +589,13 @@
   font-style: italic;
   margin: 20px 0;
   line-height: 1.6;
+}
+
+.promise-quote p.promise-quote-text {
+  font-family: "Almarai", "GE SS Two Light", "Cairo", sans-serif;
+  font-weight: 800;
+  color: #ffffff;
+  letter-spacing: 0.5px;
 }
 
 /* Animations */
@@ -576,7 +653,8 @@
 }
 
 @keyframes bounce {
-  0%, 100% {
+  0%,
+  100% {
     transform: translateY(0);
   }
   50% {
@@ -585,7 +663,8 @@
 }
 
 @keyframes pulse {
-  0%, 100% {
+  0%,
+  100% {
     transform: scale(1);
   }
   50% {

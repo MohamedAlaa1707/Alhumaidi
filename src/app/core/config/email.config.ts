@@ -1,3 +1,3 @@
 export const EMAIL_CONFIG = {
-  recipientEmail: 'moamedlaa3@gmail.com'
+  recipientEmail: "info@alhumaidi.com.sa",
 } as const;
