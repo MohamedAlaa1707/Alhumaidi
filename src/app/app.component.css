@@ -424,6 +424,7 @@
   font-family: "Almarai", "GE SS Two Light", "Cairo", sans-serif;
   font-weight: 800;
   letter-spacing: 0.5px;
+  font-size: 1.25rem;
 }
 
 /* Footer Info List */
@@ -520,7 +521,7 @@
   width: 45px;
   height: 45px;
   border-radius: 50%;
-  background-color: #2a2a2a;
+  background-color: #5a5a5a;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -538,7 +539,7 @@
 
 /* Footer Bottom */
 .footer-bottom {
-  background-color: #111111;
+  background-color: #000000;
   padding: 12px 0;
   margin-top: 15px;
   text-align: center;

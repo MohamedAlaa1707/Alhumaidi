@@ -298,7 +298,9 @@
 /* ========== Categories Section ========== */
 .categories-section {
   padding: 80px 20px;
-  background-color: #f9f9f9;
+  background-color: #fef9e1;
+  background-image: url("/photos/cream-pattern.png");
+  background-repeat: repeat;
   text-align: center;
 }
 
@@ -491,13 +493,13 @@
 .feature-item {
   text-align: center;
   padding: 30px 20px;
-  background-color: #2a2a2a;
+  background-color: #2b2b2b;
   border-radius: 15px;
   transition: all 0.3s ease;
 }
 
 .feature-item:hover {
-  background-color: #333333;
+  background-color: #666666;
   transform: translateY(-5px);
 }
 
