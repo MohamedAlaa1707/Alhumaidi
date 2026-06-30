@@ -1,5 +1,5 @@
-import { Component } from "@angular/core";
-import { CommonModule } from "@angular/common";
+import { Component } from '@angular/core';
+import { CommonModule } from '@angular/common';
 
 interface Feature {
   icon: string;
@@ -9,34 +9,34 @@ interface Feature {
 }
 
 @Component({
-  selector: "app-aboutUs",
+  selector: 'app-aboutUs',
   standalone: true,
   imports: [CommonModule],
-  templateUrl: "./aboutUs.component.html",
-  styleUrls: ["./aboutUs.component.css"],
+  templateUrl: './aboutUs.component.html',
+  styleUrls: ['./aboutUs.component.css'],
 })
 export class AboutUsComponent {
   features: Feature[] = [
     {
-      icon: "🥩",
-      title: "جودة فائقة",
+      icon: '🥩',
+      title: 'جودة فائقة',
       description:
-        "نختار اللحوم بعناية فائقة من أفضل المصادر، ونضمن لك لحوم طازجة وعالية الجودة تليق بمائدتك",
-      image: "/photos/optimized/1.webp",
+        'نختار اللحوم بعناية فائقة من أفضل المصادر، ونضمن لك لحوم طازجة وعالية الجودة تليق بمائدتك',
+      image: '/photos/about-joda.jpg',
     },
     {
-      icon: "✨",
-      title: "طازج يومياً",
+      icon: '✨',
+      title: 'طازج يومياً',
       description:
-        "نحرص على توفير لحوم طازجة كل يوم، مع الاهتمام بسلسلة التبريد والحفظ للحفاظ على الجودة والقيمة الغذائية",
-      image: "/photos/optimized/4.webp",
+        'نحرص على توفير لحوم طازجة كل يوم، مع الاهتمام بسلسلة التبريد والحفظ للحفاظ على الجودة والقيمة الغذائية',
+      image: '/photos/about-fresh.jpg',
     },
     {
-      icon: "🛡️",
-      title: "ثقة وشفافية",
+      icon: '🛡️',
+      title: 'ثقة وشفافية',
       description:
-        "جميع منتجاتنا مفحوصة ومعتمدة من الجهات الصحية، نؤمن بالشفافية الكاملة مع عملائنا في كل خطوة",
-      image: "/photos/optimized/7.webp",
+        'جميع منتجاتنا مفحوصة ومعتمدة من الجهات الصحية، نؤمن بالشفافية الكاملة مع عملائنا في كل خطوة',
+      image: '/photos/about-trust.jpg',
     },
   ];
 }
